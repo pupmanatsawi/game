@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8" />
+<title>Coin Runner</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
+<meta name="theme-color" content="#1b1035" />
+<meta name="mobile-web-app-capable" content="yes" />
+<meta name="apple-mobile-web-app-capable" content="yes" />
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<div id="app">
+  <canvas id="game"></canvas>
+
+  <div id="hud">
+    <div id="score">0</div>
+    <div id="best">BEST 0</div>
+  </div>
+
+  <div id="startScreen" class="overlay">
+    <h1>COIN RUNNER</h1>
+    <p>แตะหน้าจอเพื่อกระโดด<br/>เก็บเหรียญ หลบสิ่งกีดขวาง</p>
+    <button id="startBtn" class="btn">เริ่มเกม</button>
+  </div>
+
+  <div id="gameOverScreen" class="overlay hidden">
+    <h1>GAME OVER</h1>
+    <div id="finalScore">0</div>
+    <div id="finalBest">BEST 0</div>
+    <button id="restartBtn" class="btn">เล่นอีกครั้ง</button>
+  </div>
+
+  <button id="jumpBtn" aria-label="jump"></button>
+</div>
+<script src="game.js"></script>
+</body>
+</html>
